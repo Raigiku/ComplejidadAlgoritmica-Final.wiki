@@ -1,0 +1,5 @@
+El problema de empaquetamiento tiene como finalidad empaquetar varios objetos de diferentes tamaños en un contenedor, con el principal objetivo de que minimizar las zonas sin utilizar, es decir, el espacio perdido o desperdiciado.
+
+Este problema afecta a diversos campos de la  industria, entre ellos destacan el transporte de materia prima a través de vagones en un tren, la exportación de recursos en portacontenedores, el almacenamiento de recursos en el almacén de una fábrica, almacenamiento de archivos de computadora con tamaños específicos en bloques de memoria de tamaño fijo, entre otros.
+
+Es amplio el número de sectores que son afectados por este problema, es por ello que el presente trabajo tendrá como principal objetivo la implementación de tres algoritmos de empaquetamiento. Además se realizará un análisis de su complejidad y una aplicación que permita visualizar la distribución de los contenedores procesados por cada algoritmo.
