@@ -1,11 +1,12 @@
 1. Introducción
-2. Objetivos del estudiante
-3. Estado del arte
-4. Aporte
-5. Diseño de aplicativo para pruebas
-6. Validación de resultados y discusión
-7. Conclusiones y trabajos futuros
-8. Conclusiones
-9. Anexos
-10. Bibliografía
+2. Índice
+3. Objetivos del estudiante
+4. Estado del arte
+5. Aporte
+6. Diseño de aplicativo para pruebas
+7. Validación de resultados y discusión
+8. Conclusiones y trabajos futuros
+9. Conclusiones
+10. Anexos
+11. Bibliografía
 
